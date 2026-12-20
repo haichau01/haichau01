@@ -6,4 +6,3 @@ I enjoy working on backend services, desktop applications, and exploring contain
 
 ## 📫 Connect with Me  
 - GitHub: [haichau01](https://github.com/haichau01)  
-- LinkedIn: [hehe](https://linkedin.com/in/haichau01)  
